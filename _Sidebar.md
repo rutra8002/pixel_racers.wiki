@@ -1,0 +1,1 @@
+this sidebar is copyrighted by the person who has written this sidebar
