@@ -1,1 +1,1 @@
-this footer is copyrighted by the person who has written this footer
+#link to profiles
