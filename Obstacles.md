@@ -16,3 +16,4 @@ Limits the player's speed to a slow pace. Does nothing if they drive slow enough
 
 ## Gates
 Acts like a barrier, but alternates between stopping the player, and letting them through, allowing for shortcuts.
+<p>‎  </p>
