@@ -1,4 +1,4 @@
-## Barrier
+### Barrier
 Spawns behind the player, stops all cars by colliding with them. Lasts a short while.
 # Road spikes 
 Spawns behind the player, pops one wheel of the first car that drives over it. If not driven over, disappears after a short while.
