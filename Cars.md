@@ -8,6 +8,5 @@ There are four different car models, each with different advantages and drawback
 3. Toy car - lightweight and swift, only has three tires
 4. Police car - has better stats than others but only when driving backwards, boost still pushes the car forward and powerup obstacles spawn behind though.
 
-## Player
-
 ## Enemy
+Enemy cars race along the player and try to hinder their movement. They have access to all the same Power Ups and are subject to the same constraints. The main difference is that they always use the same vehicle - the basic car. 
