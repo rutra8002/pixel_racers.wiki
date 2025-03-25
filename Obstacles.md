@@ -10,10 +10,10 @@ Spawns behind the player, pops one wheel of the first car that drives over it. I
 Spawns randomly in one of the pre-placed spots. When driven over, sends the player spinning uncontrollably.
 <p>‎  </p>
 
-## Speedbumps
+## Speedbump
 Limits the player's speed to a slow pace. Does nothing if they drive slow enough.
 <p>‎  </p>
 
-## Gates
+## Gate
 Acts like a barrier, but alternates between stopping the player, and letting them through, allowing for shortcuts.
 <p>‎  </p>
