@@ -6,5 +6,5 @@ In medium mode the race takes place on a map in the shape of figure infinite. Th
 
 
 # Hard
-In hard mode the race takes place on a complicated, complex map. The obstacles include bananas, spikes, some ice, and a barrier that blocks a shortcut. The enemmies are skillful. There is a pitstop where the player can repair all their tires. The race consists of five laps.
+In hard mode the race takes place on a complicated, complex icy and snowy map where sporadically a snowfall happens that hinders visibility. The obstacles include bananas, spikes, some ice, and a barrier that blocks a shortcut. The enemmies are skillful. There is a pitstop where the player can repair all their tires. The race consists of five laps.
 
