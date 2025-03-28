@@ -4,7 +4,7 @@
 
 # Console
 
-You can access console by clicking ```
+You can access console by clicking ` ` `
 
 * `set_coins(amount)` - Set the global coin count
 * `infinite_nitro()` - Toggle infinite nitro
