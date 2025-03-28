@@ -5,7 +5,7 @@
 # Console
 
 You can access console by clicking `
-
+This is python console, with some custom commands:
 * `set_coins(amount)` - Set the global coin count
 * `infinite_nitro()` - Toggle infinite nitro
 * `repair_tires()` - Repair all tires
