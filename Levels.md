@@ -1,8 +1,8 @@
 # Easy
-In easy mode the race takes place on a simple map, where the only obstacles are bananas. The enemmies are easy to beat. The race consists of ten laps.
+In easy mode the race takes place on a simple map with scenic grassy surroundings, where the only obstacles are bananas. The enemmies are easy to beat. The race consists of ten laps.
 
 # Medium
-In medium mode the race takes place on a map in the shape of figure infinite. The player encounters speed bumps, patches of gravel and a puddle of oil in the middle of the map. The enemmies pose more of a challenge. The race consists of seven laps.
+In medium mode the race takes place on a fiery inferno of a map in the shape of figure infinite. The player encounters speed bumps, patches of gravel and a puddle of oil in the middle of the map. The enemmies pose more of a challenge. The race consists of seven laps.
 
 
 # Hard
