@@ -11,6 +11,7 @@
 
 # Non-original assets:
 - Jeep sprite taken from [this github page](https://github.com/StanislavPetrovV/SpriteStacking/blob/main/assets/stacked_sprites/car.png)
+- Offroad and Police car taken from [this program's templates](https://github.com/ephtracy/ephtracy.github.io/releases/tag/0.99.7)
 - JetBrainsMonoNLNerdFontMono-Regular font
 - Joystix monospace font
 - most sound effects were taken from Pixabay sound bank
