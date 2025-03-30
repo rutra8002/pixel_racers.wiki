@@ -10,6 +10,7 @@
 
 
 # Non-original assets:
+- Jeep sprite taken from [this github page](https://github.com/StanislavPetrovV/SpriteStacking/blob/main/assets/stacked_sprites/car.png)
 - JetBrainsMonoNLNerdFontMono-Regular font
 - Joystix monospace font
 - most sound effects were taken from Pixabay sound bank
