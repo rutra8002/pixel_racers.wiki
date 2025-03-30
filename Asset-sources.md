@@ -4,7 +4,7 @@
 - all maps and their visual counterparts
 - guiding arrows on the tracks
 - the icon that shows you that you're going the wrong way
-- coin
+- coin, power up, accelerator and plane 
 - tire boom sound
 - the three soundtracks for each map were made with the help of Udio AI
 
