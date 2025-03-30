@@ -1,7 +1,6 @@
 **In our game we used many assets, some of which were created by us, while others were used with the consent of their makers. Here you can find all the information about that.**
 
 # Original assets:
-- all python, text and markdown files
 - all maps and their visual counterparts
 - guiding arrows on the tracks
 - the icon that shows you that you're going the wrong way
