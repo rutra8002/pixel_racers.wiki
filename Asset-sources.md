@@ -1,3 +1,16 @@
 ### In our game we used many assets, some of which were created by us, while others were used with the consent of their makers. Here you can find all the information about that.
 
 # Original assets:
+- all maps and their visual counterparts
+- guiding arrows on the tracks
+- the icon that shows you that you're going the wrong way
+- coin
+- tire boom sound
+- the three soundtracks for each map were made with the help of Udio AI
+
+
+# Non-original assets:
+- JetBrainsMonoNLNerdFontMono-Regular font
+- Joystix monospace font
+- most sound effects were taken from Pixabay sound bank
+- the unlicensed credits music was taken from Youtube
