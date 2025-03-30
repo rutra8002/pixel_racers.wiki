@@ -7,6 +7,7 @@
 - coin, power up, accelerator and plane 
 - tire boom sound
 - the three soundtracks for each map were made with the help of Udio AI
+- InTheBeninging soundtrack was made by me, unfortunately it is not used anywhere :(
 
 
 # Non-original assets:
