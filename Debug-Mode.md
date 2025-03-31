@@ -1,6 +1,28 @@
 # Advanced stats
 
 # Map maker
+When you are in Debug Mode, there is an additional button in main menu, called "Make a map". Clicking it takes you to map maker display, in which you can create your own maps. To use map maker you need to know these shortcuts:
+* `p` - player
+* `c` - checkpoint
+* `m` - first checkpoint
+* `e` - enemy
+* `u` - powerup
+* `b` - banana
+* `n` - brama
+* `o` - arrow
+* `q` - coin
+* `v` - idk
+* `x` - increase angle
+* `z` - undo
+* `↔` - change shape of brush
+* `+` - increase size of brush
+* `-` - decrease size of brush
+* `1` - wall
+* `2` - kujawski oil
+* `3` - gravel
+* `4` - ice
+* `5` - spike
+* `6` - pitstop
 
 # Console
 
