@@ -1,4 +1,6 @@
 # Advanced stats
+When in Debug Mode, pressing the backslash key grants access to the "Advanced Stats" overlay. In the top-right corner, you'll find five lines of information: the current game version, screen resolution, FPS cap, current FPS, and the active display. Additionally, you'll have access to checkpoint data and detailed stats for each car on the map during gameplay.
+
 
 # Map maker
 When you are in Debug Mode, there is an additional button in main menu, called "Make a map". Clicking it takes you to map maker display, in which you can create your own maps. To use map maker you need to know these shortcuts:
