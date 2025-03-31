@@ -11,7 +11,7 @@ When you are in Debug Mode, there is an additional button in main menu, called "
 * `n` - brama
 * `o` - arrow
 * `q` - coin
-* `v` - idk
+* `v` - speedbump
 * `x` - increase angle
 * `z` - undo
 * `↔` - change shape of brush
