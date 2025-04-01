@@ -1,5 +1,5 @@
 # Advanced stats
-When in Debug Mode, pressing the backslash key grants access to the "Advanced Stats" overlay. In the top-right corner, you'll find five lines of information: the current game version, screen resolution, FPS cap, current FPS, and the active display. Additionally, you'll have access to checkpoint data and detailed stats for each car on the map during gameplay.
+When in Debug Mode, pressing the backslash key grants access to the "Advanced Stats" overlay. In the top-right corner, you'll find five lines of information: the current game version, screen resolution, FPS cap, current FPS, and the active display. Additionally, you'll have access to checkpoint data and detailed stats for each car on the map during gameplay. Also, when you left click anywhere on the map, your car teleports there. If you teleport inside a wall, the car will immediately warp back as a result of the way our collision works.
 
 
 # Map maker
