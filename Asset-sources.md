@@ -4,7 +4,7 @@
 - all maps and their visual counterparts
 - guiding arrows on the tracks
 - the icon that shows you that you're going the wrong way
-- coin, power up, accelerator and plane 
+- coin, power up, toy car and plane 
 - tire boom sound
 - the three soundtracks for each map were made with the help of Udio AI
 - This project was developed using PYGAME-STARTING-PROJECT as a foundation, providing a streamlined setup and essential features to accelerate development. https://github.com/Hohenzoler/PYGAME-STARTING-PROJECT
