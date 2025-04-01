@@ -1,9 +1,15 @@
 ## Installing
-### Method 1
+### Method 1 (recommended)
 - Go to the Releases page on our project's GitHub
 - Download v1.0.zip or v1.0-onefile.zip
 - Extract all the files
-- Run optics.exe
+- Run pixel_racers.exe
+
+### Method 2 
+- Clone the repository: git clone https://github.com/Hohenzoler/optyka.git
+- Navigate to the project directory: optyka
+- Install the required packages: pip install -r requirements.txt
+- Run the main script: python main.py
 
 ## First steps
 When first opening the program you should set your player name in the main menu.
