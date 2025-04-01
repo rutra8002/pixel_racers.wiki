@@ -1,13 +1,13 @@
 ## Installing
 ### Method 1 (recommended)
 - Go to the Releases page on our project's GitHub
-- Download v1.0.zip or v1.0-onefile.zip
+- Download v1.0.0.zip or v1.0.0-onefile.zip
 - Extract all the files
 - Run pixel_racers.exe
 
 ### Method 2 
 - Clone the repository: git clone https://github.com/rutra8002/pixel_racers.git
-- Navigate to the project directory: optyka
+- Navigate to the project directory
 - Install the required packages: pip install -r requirements.txt
 - Run the main script: python main.py
 
