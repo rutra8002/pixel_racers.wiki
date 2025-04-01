@@ -8,6 +8,7 @@
 - tire boom sound
 - the three soundtracks for each map were made with the help of Udio AI
 - This project was developed using PYGAME-STARTING-PROJECT as a foundation, providing a streamlined setup and essential features to accelerate development. https://github.com/Hohenzoler/PYGAME-STARTING-PROJECT
+- X that appears when you pop a tire
 
 
 # Non-original assets:
