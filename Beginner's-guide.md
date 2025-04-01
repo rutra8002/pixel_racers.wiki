@@ -1,5 +1,9 @@
 ## Installing
-napiszcie cos bo ja nwm
+### Method 1
+- Go to the Releases page on our project's GitHub
+- Download v1.0.zip or v1.0-onefile.zip
+- Extract all the files
+- Run optics.exe
 
 ## First steps
 When first opening the program you should set your player name in the main menu.
