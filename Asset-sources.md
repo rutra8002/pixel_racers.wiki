@@ -7,7 +7,6 @@
 - coin, power up, accelerator and plane 
 - tire boom sound
 - the three soundtracks for each map were made with the help of Udio AI
-- InTheBeninging and stildre, unfortunately not used anywhere :(
 - This project was developed using PYGAME-STARTING-PROJECT as a foundation, providing a streamlined setup and essential features to accelerate development. https://github.com/Hohenzoler/PYGAME-STARTING-PROJECT
 
 
