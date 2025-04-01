@@ -6,12 +6,12 @@
 - Run pixel_racers.exe
 
 ### Method 2 
-- Clone the repository: git clone https://github.com/Hohenzoler/optyka.git
+- Clone the repository: git clone https://github.com/rutra8002/pixel_racers.git
 - Navigate to the project directory: optyka
 - Install the required packages: pip install -r requirements.txt
 - Run the main script: python main.py
 
-## First steps
+## Beginner's guide
 When first opening the program you should set your player name in the main menu.
 
 After choosing a difficulty level, click play and start your race.
