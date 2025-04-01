@@ -1,5 +1,5 @@
 ## Asphalt
-The basic surface. Constitutes most of the maps' area. Provides good grip and no drawbacks. Man if only all roads could be like that...
+The basic surface. Constitutes most of the maps' area. Provides good grip and no drawbacks. Man, if only all roads could be like that...
 
 ## Kujawski Oil
 A puddle of it is in the center of the medium level. Whenever the car drives over it, it cannot accelerate, slow down, or turn. Luckily, if you managed to find yourself in it while going really slow, you can nitro your way out of the oil quickly.
